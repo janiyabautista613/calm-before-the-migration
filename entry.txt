@@ -1,0 +1,1 @@
+It's Friday evening and the migration's going in now — backup fresh from five minutes ago, rollback rehearsed twice, so worst case we're back where we started before the weekend even notices.
